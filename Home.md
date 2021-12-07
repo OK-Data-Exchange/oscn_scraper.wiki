@@ -6,4 +6,6 @@ Description of what the scraper allows the user to do
 
 ## Requestor
 
+* [Case](/case)
+
 ## Parser
