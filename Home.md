@@ -15,12 +15,12 @@ Description of what the scraper allows the user to do
 
 
 ## Parser
-* Attorney
+* [Attorney](https://github.com/AyOK-Code/oscn_scraper/wiki/Attorney)
 * Case
-* Case Changes
-* Counts
-* Docket Events
-* Events
-* Judge
+* [Case Changes](https://github.com/AyOK-Code/oscn_scraper/wiki/Case-Changes)
+* [Counts](https://github.com/AyOK-Code/oscn_scraper/wiki/Counts)
+* [Docket Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Docket-Events)
+* [Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Events)
+* [Judge](https://github.com/AyOK-Code/oscn_scraper/wiki/Judge)
 * Party
 
