@@ -6,6 +6,21 @@ Description of what the scraper allows the user to do
 
 ## Requestor
 
-* [Case](AyOK-Code/oscn_scraper/wiki/Case)
+* Case
+* Party
+* Report
+  * Daily Filings
+  * Events Scheduled
+* Search
+
 
 ## Parser
+* Attorney
+* Case
+* Case Changes
+* Counts
+* Docket Events
+* Events
+* Judge
+* Party
+
