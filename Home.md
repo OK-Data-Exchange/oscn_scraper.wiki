@@ -6,7 +6,7 @@ Description of what the scraper allows the user to do
 
 ## Requestor
 
-* Case
+* [Case](https://github.com/AyOK-Code/oscn_scraper/wiki/Case)
 * Party
 * Report
   * Daily Filings
