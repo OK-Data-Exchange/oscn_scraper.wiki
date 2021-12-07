@@ -6,6 +6,6 @@ Description of what the scraper allows the user to do
 
 ## Requestor
 
-* [Case](/case)
+* [Case](AyOK-Code/oscn_scraper/wiki/Case)
 
 ## Parser
