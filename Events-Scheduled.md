@@ -1,0 +1,1 @@
+Returns all events on the docket for a particular case type
