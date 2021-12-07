@@ -7,11 +7,11 @@ Description of what the scraper allows the user to do
 ## Requestor
 
 * [Case](https://github.com/AyOK-Code/oscn_scraper/wiki/Case)
-* Party
-* Report
-  * Daily Filings
-  * Events Scheduled
-* Search
+* [Party](https://github.com/AyOK-Code/oscn_scraper/wiki/Party)
+* [Report](https://github.com/AyOK-Code/oscn_scraper/wiki/Report)
+  * [Daily Filings](https://github.com/AyOK-Code/oscn_scraper/wiki/Daily-Filings)
+  * [Events Scheduled](https://github.com/AyOK-Code/oscn_scraper/wiki/Events-Scheduled)
+* [Search](https://github.com/AyOK-Code/oscn_scraper/wiki/Search)
 
 
 ## Parser
