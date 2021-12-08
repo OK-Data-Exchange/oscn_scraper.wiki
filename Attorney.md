@@ -1,21 +1,45 @@
-Data from case page
+# attorney.rb
 
-Link to OSCN Example Case
+## Description
 
-Link to YARD Documentation (Technical documentation)
+Parses Attorney data from the case
 
-Screenshot of data
+[Example Case](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016)
 
-Expected output based on the screenshot of data (code styled)
+## Documentation
+[YARD Documentation](https://github.com/AyOK-Code/oscn_scraper/blob/main/lib/oscn_scraper/parsers/attorney.rb) 
 
-[{
-column_one: 1, column_two: 'Nice stuff', ...
-}]
+## Expected Output 
 
-Table of each data point with three columns - Github table Name
+Screenshot
 
-Data Type - integer, string, etc.
+```
+def parse_attorney
+        return attorneys if attorney_html.blank?
 
-Short Description - A brief description of how the data is parsed
+        attorney_html.css('tbody tr').each do |a|
+          column_one = a.css('td')[0].children[0].text
+          name = parse_name(column_one)
+          bar_number = parse_bar_number(column_one)
+          address = parse_address(a)
+          all_parties = a.css('td')[1].children.select { |e| e.node_name == 'text' }
+          attorneys[:attorneys] << {
+            name: name,
+            address: address,
+            bar_number: bar_number,
+            represented_parties: all_parties.map { |e| parse_parties(e) }
+          }
+        end
+```
+## Data Points
 
-Notes - This would be a section for me to document weird things that I have run across
+| Name          | Data Type     | Description
+| ------------- | ------------- | ------------- | 
+| `name`  | Content Cell  | Content Cell  |
+| `address`  | Content Cell  | Content Cell  |
+| `bar_number`  | Content Cell  | Content Cell  |
+| `represented_parties`  | Content Cell  | Content Cell  |
+
+## Notes
+
+This would be a section for me to document weird things that I have run across
