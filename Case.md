@@ -1,17 +1,33 @@
-Scrapes this page OSCN Case Details
+# case.rb
 
-Link to OSCN Page
+The Case Requestor scrapes [this page](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016) of the Oklahoma State Courts Network (OSCN) site.
 
-Link to YARD Documentation (Technical documentation)
+[YARD Documentation](https://github.com/AyOK-Code/oscn_scraper/blob/main/lib/oscn_scraper/requestor/case.rb)
 
-Screenshot of form (if applicable)
+Screenshot of Form (if applicable)
 
-Example of how to initialize class and call method
+## Examples 
 
-requestor = OscnScraper::Requestor::Report.new({ county: 'Oklahoma', date: '2020-01-01' })
-html = requestor.fetch_daily_filings
-Other stuff if needed
+### Initialize Class 
 
-Valid Arguments - List of accepted parameters ( county , date , etc..)
+```
+def initialize(kwargs = {})
+        super()
+        @kwargs = kwargs
+        valid_params?(kwargs.keys, valid_params)
+      end
+```
+### Create Call Method
+```
+def self.fetch_case_by_number(kwargs = {})
+        new(kwargs).fetch_case_by_number
+      end
+```
 
-Notes - This would be a section for me to document weird things that I have run across
+## Valid Arguments
+
+* `county number`
+
+## Notes
+
+This would be a section for me to document weird things that I have run across
