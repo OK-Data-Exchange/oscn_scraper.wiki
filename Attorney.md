@@ -6,7 +6,7 @@ Parses Attorney data from the case
 
 [Example Case](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016)
 
-Screenshot
+Screenshot of Data
 
 ## Documentation
 [YARD Documentation](https://github.com/AyOK-Code/oscn_scraper/blob/main/lib/oscn_scraper/parsers/attorney.rb) 
