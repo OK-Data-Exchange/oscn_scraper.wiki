@@ -34,7 +34,7 @@ The data for the counts is scraped from the **Counts** section of the page on OS
 
 ## Example Case
 
-The case above returns the following information for counts (I've only included two out of the four counts listed on the case). Each count will return one object in the array.
+[This case](OSCN page) returns the following information for counts (I've only included two out of the four counts listed on the case). Each count will return one object in the array.
 
 ```
 {
