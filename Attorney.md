@@ -1,5 +1,3 @@
-# Attorney
-
 ## Description
 
 Parses Attorney data and the represented parties from the case.
