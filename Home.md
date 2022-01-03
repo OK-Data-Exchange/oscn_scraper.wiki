@@ -21,6 +21,4 @@ OscnScraper::Parsers::BaseParser.new(parsed).build_object
 ## OSCN Reports
 
 * [Reports](https://github.com/AyOK-Code/oscn_scraper/wiki/Report)
-  * [Daily Filings](https://github.com/AyOK-Code/oscn_scraper/wiki/Daily-Filings)
-  * [Events Scheduled](https://github.com/AyOK-Code/oscn_scraper/wiki/Events-Scheduled)
 * [Search](https://github.com/AyOK-Code/oscn_scraper/wiki/Search)
