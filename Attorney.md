@@ -1,45 +1,39 @@
-# attorney.rb
+# Attorney
 
 ## Description
 
-Parses Attorney data from the case
-
-[Example Case](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016)
-
-Screenshot of Data
+Parses Attorney data and the represented parties from the case.
 
 ## Documentation
 [YARD Documentation](https://github.com/AyOK-Code/oscn_scraper/blob/main/lib/oscn_scraper/parsers/attorney.rb) 
 
-## Expected Output 
+[Example Case](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016)
+
+![image](https://user-images.githubusercontent.com/8531302/147936679-8afa1d23-95fc-4839-86ca-a843bfcba7bd.png)
+
+## Expected Output
 
 ```
-def parse_attorney
-        return attorneys if attorney_html.blank?
-
-        attorney_html.css('tbody tr').each do |a|
-          column_one = a.css('td')[0].children[0].text
-          name = parse_name(column_one)
-          bar_number = parse_bar_number(column_one)
-          address = parse_address(a)
-          all_parties = a.css('td')[1].children.select { |e| e.node_name == 'text' }
-          attorneys[:attorneys] << {
-            name: name,
-            address: address,
-            bar_number: bar_number,
-            represented_parties: all_parties.map { |e| parse_parties(e) }
-          }
-        end
+attorneys: [{
+  name: "ADLER, S THOMAS II",
+  address: "",
+  bar_number: "19997",
+  represented_parties: ["PIT,   ANTHONY  LEE"]
+},
+{
+  name: "GOOD, DAN",
+  address:"",
+  bar_number:"31067",
+  represented_parties: ["PIT,   ANTHONY  LEE"]
+}]
+...
 ```
+
 ## Data Points
 
 | Name          | Data Type     | Description
 | ------------- | ------------- | ------------- | 
-| `name`  | Content Cell  | Content Cell  |
-| `address`  | Content Cell  | Content Cell  |
-| `bar_number`  | Content Cell  | Content Cell  |
-| `represented_parties`  | Content Cell  | Content Cell  |
-
-## Notes
-
-This would be a section for me to document weird things that I have run across
+| `name`  | String  | Name of the attorney  |
+| `address`  | String  | Address of attorney. This parsing   |
+| `bar_number`  | String  | Bar Number for the attorney. This data is also pulled from the OK Bar   |
+| `represented_parties`  | Array  | An array of the parties that the attorney represents on a case. In most cases, only a single party is returned, but if the attorney does represent multiple parties on a case, it will list all of them.  |
