@@ -1,9 +1,4 @@
-Welcome to the oscn_scraper wiki!
-
-# OSCN Scrape
-
-
-## Notes
+## Getting Started
 
 To view the parsed data for a case, fork the repository, open up the ruby console `irb` in the project directory and use the following code:
 
