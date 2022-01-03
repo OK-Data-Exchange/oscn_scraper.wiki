@@ -1,4 +1,4 @@
-# Description
+## Description
 
 The data for the case is scraped from the top of the page. The `filed_on` and `closed_on` dates are both parsed and attached to the main case object that is sent back.
 
