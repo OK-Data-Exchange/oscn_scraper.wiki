@@ -12,6 +12,8 @@ Parses Attorney data and the represented parties from the case.
 ## Expected Output
 
 ```
+{
+...
 attorneys: [{
   name: "ADLER, S THOMAS II",
   address: "",
@@ -25,6 +27,7 @@ attorneys: [{
   represented_parties: ["PIT,   ANTHONY  LEE"]
 }]
 ...
+}
 ```
 
 ## Data Points
