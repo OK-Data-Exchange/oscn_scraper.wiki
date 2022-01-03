@@ -12,7 +12,6 @@ OscnScraper::Parsers::BaseParser.new(parsed).build_object
 
 * [Attorney](https://github.com/AyOK-Code/oscn_scraper/wiki/Attorney)
 * [Case](https://github.com/AyOK-Code/oscn_scraper/wiki/Case)
-* [Case Changes](https://github.com/AyOK-Code/oscn_scraper/wiki/Case-Changes)
 * [Counts](https://github.com/AyOK-Code/oscn_scraper/wiki/Counts)
 * [Docket Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Docket-Events)
 * [Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Events)
