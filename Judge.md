@@ -1,19 +1,26 @@
-Data from case page
+## Description
 
-Link to OSCN Example Case
+The data for judge is scraped from the top of the page and only contains the current judge assigned to the case (not historical).
 
-Link to YARD Documentation (Technical documentation)
+## Documentation
 
-Screenshot of data
+* [OSCN page](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016)
+* [YARD Documentation]()
 
-Expected output based on the screenshot of data (code styled)
+## Example Case
 
-[{ column_one: 1, column_two: 'Nice stuff', ... }]
+[This case](https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CF-2018-1016) returns the following information for a judge
 
-Table of each data point with three columns - Github table Name
+```
+{
+ ...
+ :judge=>"Palumbo, Amy"
+ ...
+}
+```
 
-Data Type - integer, string, etc.
+## Data points
 
-Short Description - A brief description of how the data is parsed
-
-Notes - This would be a section for me to document weird things that I have run across
+| Data Point  | Data Type | Notes |
+| ------------- | ------------- | -----------
+| `judge`  | String | Name of the Judge |
