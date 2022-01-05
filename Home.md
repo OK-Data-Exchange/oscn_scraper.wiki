@@ -20,5 +20,5 @@ OscnScraper::Parsers::BaseParser.new(parsed).build_object
 
 ## OSCN Reports
 
-* [Reports](https://github.com/AyOK-Code/oscn_scraper/wiki/Report)
+* [Reports](https://github.com/AyOK-Code/oscn_scraper/wiki/Reports)
 * [Search](https://github.com/AyOK-Code/oscn_scraper/wiki/Search)
