@@ -9,5 +9,5 @@
     * [Judge](https://github.com/AyOK-Code/oscn_scraper/wiki/Judge)
     * [Party](https://github.com/AyOK-Code/oscn_scraper/wiki/Party)
   * [OSCN Reports](https://github.com/AyOK-Code/oscn_scraper/wiki#oscn-reports)
-    * [Reports](https://github.com/AyOK-Code/oscn_scraper/wiki/Report)
+    * [Reports](https://github.com/AyOK-Code/oscn_scraper/wiki/Reports)
     * [Search](https://github.com/AyOK-Code/oscn_scraper/wiki/Search)
