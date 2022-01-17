@@ -1,6 +1,6 @@
 ## Getting Started
 
-To view the parsed data for a case, fork the repository, open up the ruby console `irb` in the project directory and use the following code:
+To view the parsed data for a case, fork the repository, open up the Ruby console `irb` in the project directory and use the following code:
 
 ```ruby
 html = OscnScraper::Requestor::Case.new({county: 'Oklahoma', number: 'CF-2018-1016'}).fetch_case_by_number
