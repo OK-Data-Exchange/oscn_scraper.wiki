@@ -6,6 +6,7 @@
     * [Counts](https://github.com/AyOK-Code/oscn_scraper/wiki/Counts)
     * [Docket Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Docket-Events)
     * [Events](https://github.com/AyOK-Code/oscn_scraper/wiki/Events)
+    * [Issues](https://github.com/AyOK-Code/oscn_scraper/wiki/Issues)
     * [Judge](https://github.com/AyOK-Code/oscn_scraper/wiki/Judge)
     * [Party](https://github.com/AyOK-Code/oscn_scraper/wiki/Party)
   * [OSCN Reports](https://github.com/AyOK-Code/oscn_scraper/wiki#oscn-reports)
